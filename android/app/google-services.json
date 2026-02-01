@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "119948231897",
+    "project_id": "fcm-todo-43",
+    "storage_bucket": "fcm-todo-43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119948231897:android:9fd2f11e7a93a120c5aac8",
+        "android_client_info": {
+          "package_name": "com.fcm.notification.fcm_notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTw58WGJ_BW0y17GtIsXJeF4whXBMgVS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:119948231897:android:b170378253afb564c5aac8",
+        "android_client_info": {
+          "package_name": "com.fcm.practice.notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTw58WGJ_BW0y17GtIsXJeF4whXBMgVS8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
